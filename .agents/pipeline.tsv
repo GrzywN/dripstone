@@ -1,0 +1,12 @@
+stage	id	path	title
+1	vision	product/vision.html	Vision and product principles
+1	personas	product/personas.html	Personas, ICP and anti-persona
+1	value-proposition	product/value-proposition.html	Value proposition and positioning
+1	business-quilt	product/business-quilt.html	Business Quilt
+1	glossary	product/glossary.html	Domain glossary
+2	journey	product/journey.html	Customer journey
+2	metrics	product/metrics.html	North Star and pirate metrics
+2	hypotheses	product/hypotheses.html	Assumptions, hypotheses and experiments
+2	risks	product/risks.html	Pre-mortem and kill criteria
+3	values	product/company/values.html	Core values
+3	culture	product/company/culture.html	Culture code
